@@ -1,87 +1,90 @@
-### Hi there 👋, I'm Shanny RAHAJARASONY
+### Hi, I'm Shanny RAHAJARASONY
 
-Master's student (M2) in Computer Science at the National School of Computer Science (ENI) — Fianarantsoa, Madagascar (graduating November 2026)
-Full-Stack & AI Developer — passionate about artificial intelligence, process orchestration and cloud
-Currently **looking for a full-stack / AI developer position** (full-time or fixed-term), in Fianarantsoa or fully remote
+**Software engineer, Full-Stack & AI**, based in Fianarantsoa, Madagascar.
+Engineering degree in Computer Science from the École Nationale d'Informatique (ENI) de Fianarantsoa, 2026.
+
+I build complete web and mobile apps, from the API to deployment, and add AI and IoT when the project calls for it.
+
+**Available for a developer role (full-time) or freelance work**, on-site in Fianarantsoa or fully remote.
 
 ---
 
-### What I do
-- **Full-Stack**: React, Node.js, Flutter
-- **Artificial Intelligence**: GPT-4, Whisper, Machine Learning (scikit-learn, KNIME)
-- **DevOps & Cloud**: Docker, Kubernetes (GKE, Minikube)
-- **Automation & BPM**: n8n, Bonita BPM
+### Featured projects
+
+| Project                     | What it is                                                                   | Highlights                                                                                                                                                                                                                                                                                 |
+| --------------------------- | ---------------------------------------------------------------------------- | ------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------------ |
+| **Ketsanova**               | Farming platform built on my own during my final-year internship at VFTM     | Offline Flutter app (35 screens), Node.js/TypeScript API (38 data models), React admin, plant disease diagnosis from a photo (Gemini, Pl@ntNet), ESP32 IoT sensors, 133 automated tests. Code owned by Ketsanova, not public. [Presentation site](https://ketsanova-app.devwithshanny.com) |
+| **E-Collecte**              | Field data collection app, delivered on my own during my internship at ISERP | Flutter app (47 screens) and Node.js, Prisma, PostgreSQL API (15 routes, 12 tables). Code owned by ISERP.                                                                                                                                                                                  |
+| **BG Remover Pro**          | AI background removal, live in production                                    | Under 2 s per image, Flask API in Docker. [Try it online](https://shanny01-bg-remover-api.hf.space)                                                                                                                                                                                        |
+| **MERN on Kubernetes**      | MERN app deployed on Google Kubernetes Engine                                | HPA autoscaling from 2 to 10 pods, load-tested with 10,000 requests                                                                                                                                                                                                                        |
+| **Churn prediction**        | Customer churn model on 7,043 customers                                      | Random Forest at 85% accuracy (AUC 0.86), K-Means segmentation                                                                                                                                                                                                                             |
+| **AI multi-agent platform** | Team project, I was the lead developer                                       | 4 Python agents with GPT-4 that collect, summarise, translate and publish to Notion                                                                                                                                                                                                        |
+
+All 10 projects, with case studies and screenshots: **[devwithshanny.com](https://devwithshanny.com)**
+
+---
 
 ### Tech stack
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+
+**Mobile and web:** Flutter, Dart, React Native, React, TypeScript, JavaScript, Tailwind CSS
+**Backend:** Node.js, Express, FastAPI, Flask, Prisma, REST APIs, Socket.io
+**Databases:** PostgreSQL, MySQL, MongoDB, SQLite
+**AI and data:** GPT-4, Gemini, Claude, Whisper, scikit-learn, KNIME, Prolog
+**IoT:** ESP32, Arduino, DHT22, SIM800L
+**Cloud and DevOps:** Docker, Kubernetes (GKE), Google Cloud, Render, GitHub Actions
+**Processes:** Bonita BPM, BPMN, n8n, Scrum
+
 ![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
+![React](https://img.shields.io/badge/-React-20232A?style=flat-square&logo=react&logoColor=61DAFB)
+![TypeScript](https://img.shields.io/badge/-TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
+![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
 ![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+![Prisma](https://img.shields.io/badge/-Prisma-2D3748?style=flat-square&logo=prisma&logoColor=white)
 ![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
 ![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![Git](https://img.shields.io/badge/-Git-F05032?style=flat-square&logo=git&logoColor=white)
-
-### Flagship project (live in production)
-**BG Remover Pro** — AI-powered background removal → [Try it online](https://shanny01-bg-remover-api.hf.space)
-
-### 📫 Get in touch
-- 🌐 Portfolio: [devwithshanny.com](https://devwithshanny.com)
-- 💼 LinkedIn: [shanny-rahajarasony](https://linkedin.com/in/shanny-rahajarasony)
-- ✉️ Email: contact@devwithshanny.com
-
-
-
-
-
-
-
-
-
-
-
-<details>
-<summary>🇫🇷 Version française</summary>
-
-### Hi there 👋, I'm Shanny RAHAJARASONY
-
-Master 2 en Informatique à l'École Nationale d'Informatique (ENI) — Fianarantsoa, Madagascar (soutenance en novembre 2026)
-Développeur Full-Stack & IA — passionné par l'intelligence artificielle, l'orchestration de processus et le cloud
-Actuellement **en recherche d'un poste de développeur full-stack / IA** (CDI ou CDD), à Fianarantsoa ou en full remote
+![Google Cloud](https://img.shields.io/badge/-Google_Cloud-4285F4?style=flat-square&logo=googlecloud&logoColor=white)
+![Arduino](https://img.shields.io/badge/-Arduino-00878F?style=flat-square&logo=arduino&logoColor=white)
 
 ---
 
-### Ce que je fais
-- **Full-Stack** : React, Node.js, Flutter
-- **Intelligence Artificielle** : GPT-4, Whisper, Machine Learning (scikit-learn, KNIME)
-- **DevOps & Cloud** : Docker, Kubernetes (GKE, Minikube)
-- **Automatisation & BPM** : n8n, Bonita BPM
+### Get in touch
 
-### Stack technique
-![JavaScript](https://img.shields.io/badge/-JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
-![Python](https://img.shields.io/badge/-Python-3776AB?style=flat-square&logo=python&logoColor=white)
-![React](https://img.shields.io/badge/-React-61DAFB?style=flat-square&logo=react&logoColor=black)
-![Node.js](https://img.shields.io/badge/-Node.js-339933?style=flat-square&logo=node.js&logoColor=white)
-![Flutter](https://img.shields.io/badge/-Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
-![Docker](https://img.shields.io/badge/-Docker-2496ED?style=flat-square&logo=docker&logoColor=white)
-![Kubernetes](https://img.shields.io/badge/-Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/-PostgreSQL-4169E1?style=flat-square&logo=postgresql&logoColor=white)
+- Portfolio, resume and call booking: [devwithshanny.com](https://devwithshanny.com)
+- LinkedIn: [shanny-rahajarasony](https://linkedin.com/in/shanny-rahajarasony)
+- Email: contact@devwithshanny.com
 
-###  Projet phare (déployé en prod)
- **BG Remover Pro** — Suppression d'arrière-plan par IA → [Tester en ligne](https://shanny01-bg-remover-api.hf.space)
+Languages: French (fluent, B2), English (A2)
 
-### 📫 Me contacter
-- 🌐 Portfolio : [devwithshanny.com](https://devwithshanny.com)
-- 💼 LinkedIn : [shanny-rahajarasony](https://linkedin.com/in/shanny-rahajarasony)
-- ✉️ Email : contact@devwithshanny.com
+<details>
+<summary>Version française</summary>
+
+### Bonjour, je suis Shanny RAHAJARASONY
+
+**Ingénieur informatique, Full-Stack & IA**, basé à Fianarantsoa, Madagascar.
+Diplômé ingénieur en informatique de l'École Nationale d'Informatique (ENI) de Fianarantsoa en 2026.
+
+Je conçois des applications web et mobiles complètes, de l'API au déploiement, et j'y intègre l'IA et l'IoT quand le projet le demande.
+
+**Disponible pour un poste de développeur (CDI/CDD) ou en freelance**, à Fianarantsoa ou en full remote.
+
+### Projets phares
+
+- **Ketsanova** : plateforme agricole réalisée seul pendant mon stage de fin d'études à la VFTM. Application Flutter hors connexion (35 écrans), API Node.js/TypeScript (38 modèles de données), administration React, diagnostic des plantes par photo (Gemini, Pl@ntNet), capteurs IoT ESP32, 133 tests automatisés. Code propriété de Ketsanova, non public. [Site de présentation](https://ketsanova-app.devwithshanny.com)
+- **E-Collecte** : application de collecte de données terrain, livrée seul pendant mon stage à l'ISERP. Flutter (47 écrans) et API Node.js, Prisma, PostgreSQL (15 routes, 12 tables). Code propriété de l'ISERP.
+- **BG Remover Pro** : suppression d'arrière-plan par IA, en production, moins de 2 s par image. [Tester en ligne](https://shanny01-bg-remover-api.hf.space)
+- **MERN sur Kubernetes** : déploiement sur GKE, autoscaling de 2 à 10 pods, testé avec 10 000 requêtes.
+- **Prédiction du churn** : Random Forest à 85 % d'exactitude (AUC 0,86) sur 7 043 clients.
+- **Plateforme multi-agents IA** : projet d'équipe dont j'étais le lead développeur ; 4 agents Python et GPT-4.
+
+Les 10 projets, avec études de cas et captures : **[devwithshanny.com](https://devwithshanny.com)**
+
+### Me contacter
+
+- Portfolio, CV et prise de rendez-vous : [devwithshanny.com](https://devwithshanny.com)
+- LinkedIn : [shanny-rahajarasony](https://linkedin.com/in/shanny-rahajarasony)
+- E-mail : contact@devwithshanny.com
+
+Langues : français (courant, B2), anglais (A2)
 
 </details>
-
-
-
-
-
-
